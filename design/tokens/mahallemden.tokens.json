@@ -1,0 +1,164 @@
+{
+  "meta": {
+    "source": "stitch",
+    "projectId": "projects/4842873513940595950",
+    "designSystemId": "assets/mahallemden_brand",
+    "designSystemName": "Mahallemden Brand",
+    "version": "2"
+  },
+  "stitch": {
+    "colorMode": "LIGHT",
+    "colorVariant": "EXPRESSIVE",
+    "customColor": "#ab3500",
+    "headlineFont": "PLUS_JAKARTA_SANS",
+    "bodyFont": "PLUS_JAKARTA_SANS",
+    "labelFont": "PLUS_JAKARTA_SANS",
+    "roundness": "ROUND_EIGHT"
+  },
+  "colors": {
+    "brand": {
+      "50": "#fff1ed",
+      "100": "#ffdbd0",
+      "200": "#ffb59d",
+      "300": "#ff9067",
+      "400": "#ff6b35",
+      "500": "#ab3500",
+      "600": "#832600",
+      "700": "#5f1900",
+      "800": "#390c00",
+      "900": "#1a0500"
+    },
+    "leaf": {
+      "50": "#e4f6f5",
+      "100": "#b4e8e6",
+      "200": "#63d8d3",
+      "300": "#00c4be",
+      "400": "#00a7a2",
+      "500": "#006764",
+      "600": "#005250",
+      "700": "#003d3b",
+      "800": "#002726",
+      "900": "#001211"
+    },
+    "saffron": {
+      "100": "#FFF1CC",
+      "300": "#F8D98D",
+      "500": "#F5C66B",
+      "700": "#C88C1B"
+    },
+    "surface": {
+      "base": "#fcf9f8",
+      "raised": "#ffffff",
+      "muted": "#f0eded",
+      "inverse": "#1b1c1c"
+    },
+    "ink": {
+      "DEFAULT": "#1b1c1c",
+      "soft": "#594139",
+      "muted": "#8d7168"
+    },
+    "border": {
+      "subtle": "#e1bfb5",
+      "strong": "#8d7168"
+    },
+    "feedback": {
+      "success": "#006764",
+      "warning": "#C88C1B",
+      "danger": "#ba1a1a"
+    }
+  },
+  "semantic": {
+    "light": {
+      "text": "#1b1c1c",
+      "background": "#fcf9f8",
+      "tint": "#ab3500",
+      "icon": "#594139",
+      "tabIconDefault": "#8d7168",
+      "tabIconSelected": "#ab3500",
+      "card": "#ffffff",
+      "border": "#e1bfb5",
+      "success": "#006764",
+      "warning": "#C88C1B",
+      "danger": "#ba1a1a"
+    },
+    "dark": {
+      "text": "#f2ded9",
+      "background": "#231917",
+      "tint": "#ffb59d",
+      "icon": "#ddc0b9",
+      "tabIconDefault": "#89726b",
+      "tabIconSelected": "#ffb59d",
+      "card": "#2c1f1b",
+      "border": "#56423d",
+      "success": "#63d8d3",
+      "warning": "#F5C66B",
+      "danger": "#ffb4ab"
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "body": "PlusJakartaSans",
+      "headline": "PlusJakartaSans-Bold",
+      "label": "PlusJakartaSans-SemiBold",
+      "mono": "Space Mono"
+    },
+    "scale": {
+      "displayLg": {
+        "fontFamily": "Plus Jakarta Sans",
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "lineHeight": "36px",
+        "letterSpacing": "-0.02em"
+      },
+      "displayMd": {
+        "fontFamily": "Plus Jakarta Sans",
+        "fontSize": "22px",
+        "fontWeight": "700",
+        "lineHeight": "28px",
+        "letterSpacing": "-0.01em"
+      },
+      "titleLg": {
+        "fontFamily": "Plus Jakarta Sans",
+        "fontSize": "18px",
+        "fontWeight": "600",
+        "lineHeight": "24px"
+      },
+      "bodyLg": {
+        "fontFamily": "Plus Jakarta Sans",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px"
+      },
+      "bodyMd": {
+        "fontFamily": "Plus Jakarta Sans",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px"
+      },
+      "labelMd": {
+        "fontFamily": "Plus Jakarta Sans",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "18px",
+        "letterSpacing": "0.01em"
+      }
+    }
+  },
+  "spacing": {
+    "content-xs": "4px",
+    "content-sm": "8px",
+    "content-md": "12px",
+    "content-lg": "16px",
+    "content-xl": "24px",
+    "content-2xl": "32px",
+    "content-3xl": "40px"
+  },
+  "radius": {
+    "sm": "4px",
+    "brand": "12px",
+    "lg": "16px",
+    "xl": "24px",
+    "pill": "999px",
+    "full": "9999px"
+  }
+}

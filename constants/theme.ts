@@ -1,53 +1,59 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
- */
-
 import { Platform } from 'react-native';
+import {
+  designTokens,
+  radiusTokens,
+  semanticColors,
+  spacingTokens,
+  stitchDesignSystem,
+  typographyTokens,
+} from '@/design/tokens';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+const fallbackSans = "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
+const fallbackMono =
+  "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace";
 
-export const Colors = {
-  light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
-  },
-  dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
-  },
-};
+export const DesignTokens = designTokens;
+export const StitchDesignSystem = stitchDesignSystem;
+export const Colors = semanticColors;
+export const Spacing = spacingTokens;
+export const Radius = radiusTokens;
+export const Typography = typographyTokens.scale;
 
-export const Fonts = Platform.select({
-  ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
-    mono: 'ui-monospace',
-  },
-  default: {
-    sans: 'normal',
+const bodyFont = typographyTokens.fontFamily.body;
+const headlineFont = typographyTokens.fontFamily.headline;
+const labelFont = typographyTokens.fontFamily.label;
+
+export const Fonts =
+  Platform.select({
+    ios: {
+      sans: bodyFont,
+      serif: 'ui-serif',
+      rounded: headlineFont,
+      mono: 'ui-monospace',
+      display: headlineFont,
+      label: labelFont,
+    },
+    default: {
+      sans: bodyFont,
+      serif: 'serif',
+      rounded: headlineFont,
+      mono: 'monospace',
+      display: headlineFont,
+      label: labelFont,
+    },
+    web: {
+      sans: `'${bodyFont}', ${fallbackSans}`,
+      serif: "Georgia, 'Times New Roman', serif",
+      rounded: `'${headlineFont}', ${fallbackSans}`,
+      mono: fallbackMono,
+      display: `'${headlineFont}', ${fallbackSans}`,
+      label: `'${labelFont}', ${fallbackSans}`,
+    },
+  }) ?? {
+    sans: bodyFont,
     serif: 'serif',
-    rounded: 'normal',
+    rounded: headlineFont,
     mono: 'monospace',
-  },
-  web: {
-    sans: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
-    serif: "Georgia, 'Times New Roman', serif",
-    rounded: "'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif",
-    mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
-  },
-});
+    display: headlineFont,
+    label: labelFont,
+  };
